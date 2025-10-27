@@ -1,0 +1,37 @@
+{
+  "name": "kairos-chemistry-forms",
+  "version": "2.0.0",
+  "description": "Automated Google Forms generation for NGSS-aligned chemistry lessons",
+  "main": "src/Code.js",
+  "scripts": {
+    "push": "clasp push",
+    "pull": "clasp pull",
+    "open": "clasp open",
+    "deploy": "clasp push && echo '✅ Deployed to Apps Script'",
+    "test": "echo 'No automated tests yet - test manually in Apps Script'",
+    "lint": "eslint src/ --ext .js --no-eslintrc --env es6 || echo 'Linting done (Apps Script dialect)'"
+  },
+  "keywords": [
+    "education",
+    "chemistry",
+    "google-forms",
+    "apps-script",
+    "ngss",
+    "middle-school",
+    "assessment",
+    "automation"
+  ],
+  "author": "Louis Rosche <louis.rosche@kairosacademies.org>",
+  "license": "SEE LICENSE IN README.md",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/kairos-chemistry-forms.git"
+  },
+  "devDependencies": {
+    "@google/clasp": "^2.4.2",
+    "eslint": "^8.57.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

@@ -1,0 +1,40 @@
+# Apps Script
+.clasp.json
+.clasprc.json
+appsscript.json
+
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+*.tmp
+temp/
+.cache/
+
+# Build outputs
+dist/
+build/
+
+# Personal notes
+NOTES.md
+TODO.md

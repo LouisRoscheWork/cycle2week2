@@ -1,0 +1,15 @@
+{
+  "scriptId": "YOUR_SCRIPT_ID_HERE",
+  "rootDir": "src"
+}
+
+// SETUP INSTRUCTIONS:
+// 1. Install clasp: npm install -g @google/clasp
+// 2. Login: clasp login
+// 3. Create project: clasp create --title "Kairos Chemistry Forms" --type standalone
+//    This will generate a real .clasp.json with your actual scriptId
+// 4. Deploy: clasp push
+// 5. Open in browser: clasp open
+
+// NOTE: .clasp.json is git-ignored for security
+// Each developer creates their own .clasp.json locally
